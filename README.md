@@ -2,6 +2,7 @@
 
 ## About
 
+HI, my course is STEM, my section is Cesium, and my instructor is Sir Paol0
 I am Vinn Dominic B. Arana, a grade 9 student from Cesium.
 
 ## Members
