@@ -12,6 +12,11 @@ I am Vinn Dominic B. Arana, a grade 9 student from Cesium.
 | Vinn Dominic B. Arana | Student A | https://github.com/Vdbarana |
 | Nathan Andrei G. Palma | Student B | https://github.com/NathanDeCoco |
 
+## Tools We Use
+* GitHub
+* Visual Studio Code
+* Discord
+
 ## Contact
 
 Ask us questions through the Issues tab.
