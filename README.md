@@ -1,1 +1,9 @@
 # team-readme
+
+## About
+
+his repository is for our branching and merge conflict activity.
+
+## Contact
+
+Ask us questions through the Issues tab.
