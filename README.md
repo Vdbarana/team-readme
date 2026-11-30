@@ -2,7 +2,7 @@
 
 ## About
 
-his repository is for our branching and merge conflict activity.
+I am Vinn Dominic B. Arana, a grade 9 student from Cesium.
 
 ## Members
 
