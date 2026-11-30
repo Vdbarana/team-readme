@@ -2,7 +2,7 @@
 
 ## About
 
-his repository is for our branching and merge conflict activity.
+HI, my course is STEM, my section is Cesium, and my instructor is Sir Paolo
 
 ## Members
 
