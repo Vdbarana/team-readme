@@ -1,5 +1,12 @@
 # team-readme
 
+## Table of Contents
+- [About](#about)
+- [Members](#members)
+- [Tools We Use](#tools-we-use)
+- [Meeting Schedule](#meeting-schedule)
+- [Contact](#contact)
+
 ## About
 
 HI, my course is STEM, my section is Cesium, and my instructor is Sir Paol0
