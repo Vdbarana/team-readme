@@ -15,7 +15,7 @@ I am Vinn Dominic B. Arana, a grade 9 student from Cesium.
 ##Meeting Schedule
 
 | Day | Time |
-| --- | --- | --- |
+| --- | --- | 
 | Monday | 7:00 PM |
 | Thursday | 7:00 PM |
 
